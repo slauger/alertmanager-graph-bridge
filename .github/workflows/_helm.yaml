@@ -30,7 +30,7 @@ jobs:
       - name: Install helm-unittest plugin
         env:
           # renovate: datasource=github-releases depName=helm-unittest/helm-unittest
-          HELM_UNITTEST_VERSION: "v1.2.1"
+          HELM_UNITTEST_VERSION: "v1.3.0"
           HELM_UNITTEST_KEY_FINGERPRINT: 853008CD0B0A5A2DA04FF8A5616AD47F65B54AC7
         run: |
           GNUPGHOME="$(mktemp -d)"
